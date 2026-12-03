@@ -35,4 +35,5 @@
   - [ ] [PMPP](https://www.amazon.com/Programming-Massively-Parallel-Processors-Hands-dp-0323912311/dp/0323912311)
   - [ ] [LeetGPU](https://leetgpu.com/challenges)
 - [ ] [awesomeMLSys](https://github.com/gpu-mode/awesomeMLSys)
+- [ ] [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai)
 - [ ] [Andrej Karpathy videos](https://www.youtube.com/@AndrejKarpathy/videos)
